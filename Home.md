@@ -8,7 +8,7 @@
 
 ### For documents
 
-[recommend you read about markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+[Recommend you read about markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
 ### Hardware diagram
 
