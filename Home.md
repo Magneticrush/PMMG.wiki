@@ -6,5 +6,10 @@
 
 ## Links to research
 
+### For documents
+
 [recommend you read about markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
+### Hardware diagram
+
+[Eagle](https://www.autodesk.com/products/eagle/free-download)
