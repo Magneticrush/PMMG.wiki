@@ -13,3 +13,4 @@
 ### Hardware diagram
 
 [Eagle](https://www.autodesk.com/products/eagle/free-download)
+[Fritzing](http://fritzing.org/home/)
